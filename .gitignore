@@ -1,0 +1,6 @@
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+taxi_trip/NYC.csv
+hotel_booking/hotel_bookings.csv
